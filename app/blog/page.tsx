@@ -11,8 +11,8 @@ import {
 import type { NewsApiArticle } from "@/lib/newsapi";
 
 export const metadata: Metadata = {
-  title: "Blog - NextPage",
-  description: "Read the latest news and editorial articles from NextPage across all categories.",
+  title: "Blog - NewsToday",
+  description: "Read the latest news and editorial articles from NewsToday across all categories.",
 };
 
 const sidebarCategories = [9, 10, 11, 12, 13, 14, 15, 16].map((n) => ({

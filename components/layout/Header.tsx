@@ -170,7 +170,7 @@ export function Header() {
           <div className="flex items-center justify-between lg:hidden">
             <Link className="inline-block" href="/">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/img/logo.png" alt="NextPage" className="h-9" />
+              <img src="/img/logo.png" alt="NewsToday" className="h-9" />
             </Link>
             <button
               type="button"

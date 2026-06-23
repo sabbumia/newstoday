@@ -11,8 +11,8 @@ import { getSessionFromCookies } from "@/lib/session";
 import { queryOne } from "@/lib/db";
 
 export const metadata: Metadata = {
-  title: "Dashboard - NextPage",
-  description: "Your personal NextPage dashboard.",
+  title: "Dashboard - NewsToday",
+  description: "Your personal NewsToday dashboard.",
 };
 
 interface UserRow {

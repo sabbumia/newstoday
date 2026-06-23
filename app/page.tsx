@@ -76,7 +76,7 @@ const TAG_HEALTH: PostTag    = { label: "Health",        color: "light-blue",  h
 // ─── Metadata ─────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title: "NextPage — Live News Portal",
+  title: "NewsToday — Live News Portal",
   description: "Stay up to date with the latest breaking news across technology, sports, entertainment, business, fashion, health, and more.",
 };
 

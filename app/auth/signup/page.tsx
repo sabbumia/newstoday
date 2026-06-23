@@ -267,7 +267,7 @@ export default function SignUpPage() {
         </div>
 
         <p className="mt-6 text-center text-xs text-white/30">
-          © {new Date().getFullYear()} NextPage. All rights reserved.
+          © {new Date().getFullYear()} NewsToday. All rights reserved.
         </p>
       </div>
     </div>
