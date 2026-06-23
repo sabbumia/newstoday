@@ -292,7 +292,7 @@ export default function AnalyticsPage() {
                     ))}
                   </Pie>
                   <Tooltip
-                    formatter={(value: number) => [`${value}%`, "Share"]}
+                    formatter={(value) => [`${value}%`, "Share"]}
                     contentStyle={{
                       borderRadius: "12px",
                       border: "1px solid #e2e8f0",
