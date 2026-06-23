@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--heading-color);
+    font-family: var(--heading-font);
+    font-weight: 500;
+  }
+  h1 { font-size: 60px; line-height: 1.3333333333; }
+  h2 { font-size: 40px; line-height: 1.3380952381; }
+  h3 { font-size: 36px; line-height: 1.3833333333; }
+  h4 { font-size: 30px; line-height: 1.3380952381; }
+  h5 { font-size: 24px; line-height: 1.3380952381; }
+  h6 { font-size: 18px; line-height: 1.3380952381; }
+  p { color: var(--paragraph-color); margin-bottom: 10px; }
+  a { color: inherit; text-decoration: none; transition: 0.4s; }
+  a:hover { color: var(--main-color); }
+  img { max-width: 100%; }
+}
+
+:root {
+  --main-color: #097bed;
+  --heading-color: #201654;
+  --paragraph-color: #565872;
+  --search-bg-color: #086ed5;
+  --heading-font: var(--font-rubik), sans-serif;
+  --body-font: var(--font-rubik), sans-serif;
+}
+
+/* -----------------------------------------------------------
+   Icon fonts (FontAwesome 4.7 + Line Awesome) — kept as the
+   original webfonts per project decision; only the glyphs the
+   site actually uses are mapped below instead of pulling in the
+   full vendor stylesheet.
+----------------------------------------------------------- */
+@font-face {
+  font-family: "FontAwesome";
+  src: url("/fonts/fontawesome-webfont.eot?v=4.7.0");
+  src: url("/fonts/fontawesome-webfont.eot?#iefix&v=4.7.0") format("embedded-opentype"),
+    url("/fonts/fontawesome-webfont.woff2?v=4.7.0") format("woff2"),
+    url("/fonts/fontawesome-webfont.woff?v=4.7.0") format("woff"),
+    url("/fonts/fontawesome-webfont.ttf?v=4.7.0") format("truetype"),
+    url("/fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "LineAwesome";
+  src: url("/fonts/line-awesome.eot?v=1.1.");
+  src: url("/fonts/line-awesome.eot??v=1.1.#iefix") format("embedded-opentype"),
+    url("/fonts/line-awesome.woff2?v=1.1.") format("woff2"),
+    url("/fonts/line-awesome.woff?v=1.1.") format("woff"),
+    url("/fonts/line-awesome.ttf?v=1.1.") format("truetype"),
+    url("/fonts/line-awesome.svg?v=1.1.#fa") format("svg");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+.fa {
+  display: inline-block;
+  font: normal normal normal 14px/1 FontAwesome;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.la {
+  font: normal normal normal 16px/1 LineAwesome;
+  font-size: inherit;
+  text-decoration: inherit;
+  text-transform: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.fa-angle-left:before { content: "\f104"; }
+.fa-angle-right:before { content: "\f105"; }
+.fa-angle-up:before { content: "\f106"; }
+.fa-calendar:before { content: "\f073"; }
+.fa-clock-o:before { content: "\f017"; }
+.fa-comments:before { content: "\f086"; }
+.fa-envelope:before { content: "\f0e0"; }
+.fa-envelope-o:before { content: "\f003"; }
+.fa-facebook:before { content: "\f09a"; }
+.fa-google:before { content: "\f1a0"; }
+.fa-google-plus:before { content: "\f0d5"; }
+.fa-instagram:before { content: "\f16d"; }
+.fa-map-marker:before { content: "\f041"; }
+.fa-pencil:before { content: "\f040"; }
+.fa-phone:before { content: "\f095"; }
+.fa-play:before { content: "\f04b"; }
+.fa-plus:before { content: "\f067"; }
+.fa-quote-right:before { content: "\f10e"; }
+.fa-search:before { content: "\f002"; }
+.fa-twitter:before { content: "\f099"; }
+.fa-user:before { content: "\f007"; }
+.fa-youtube-play:before { content: "\f16a"; }
+
+.la-arrow-right:before { content: "\f121"; }
+.la-angle-left:before { content: "\f111"; }
+.la-angle-right:before { content: "\f112"; }
+
+/* -----------------------------------------------------------
+   Effects with no clean Tailwind utility equivalent
+----------------------------------------------------------- */
+@keyframes backto-top-bounce {
+  0% { transform: translateY(-5px); }
+  50% { transform: translateY(10px); }
+  100% { transform: translateY(-5px); }
+}
+.back-to-top {
+  animation: backto-top-bounce 4s infinite ease-in-out;
+}
+
+@keyframes sk-rotate {
+  100% { transform: rotate(360deg); }
+}
+@keyframes sk-bounce {
+  0%, 100% { transform: scale(0); }
+  50% { transform: scale(1); }
+}
+.spinner { animation: sk-rotate 2s infinite linear; }
+.spinner .dot1,
+.spinner .dot2 {
+  animation: sk-bounce 2s infinite ease-in-out;
+}
+.spinner .dot2 {
+  animation-delay: -1s;
+}
+
+.body-overlay-cursor {
+  cursor: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVBAMAAABbObilAAAAMFBMVEVMaXH////////////////////////////////////////////////////////////6w4mEAAAAD3RSTlMAlAX+BKLcA5+b6hJ7foD4ZP1OAAAAkUlEQVR4XkWPoQ3CUBQAL4SktoKAbCUjgAKLJZ2ABYosngTJCHSD6joUI6BZgqSoB/+Shqde7sS9x3OGk81fdO+texMtRVTia+TsQtHEUJLdohJfgNNPJHyEJPZTsWLoxShqsWITazEwqePAn69Sw2TUxk1+euPis3EwaXy8RMHSZBIlRcKKnC5hRctjMf57/wJbBlAIs9k1BAAAAABJRU5ErkJggg=="), progress;
+}
+
+@keyframes mfp-zoom {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@media (max-width: 991px) {
+  .navbar-nav .sub-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  .navbar-nav .sub-menu.is-open {
+    max-height: 1000px;
+  }
+}
